@@ -12,7 +12,7 @@ def fetch_poster(movies_id):
         response = requests.get(url)
         data = response.json()
         if "poster_path" in data and data["poster_path"]:
-            return 'https://image.tmdb.org/t/p/w500/' + data['poster_path']
+            return 'https://image.tmdb.org/t/p/w185/' + data['poster_path']
         else:
             return "https://via.placeholder.com/500x750?text=No+Poster+Available"
     except Exception:
